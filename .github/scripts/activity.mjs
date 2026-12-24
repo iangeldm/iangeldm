@@ -10,7 +10,7 @@ const response = await fetch("https://api.github.com/graphql", {
   method: "POST",
   headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, "User-Agent": "profile-readme-activity" },
   body: JSON.stringify({
-    query: `{ user(login: "iangelmanuel") { contributionsCollection {
+    query: `{ user(login: "iangeldm") { contributionsCollection {
       totalCommitContributions totalPullRequestContributions
       contributionCalendar { totalContributions weeks { contributionDays { weekday contributionCount contributionLevel } } }
     } } }`,
