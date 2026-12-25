@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 
 const { glyphs, staticPaths } = JSON.parse(readFileSync(new URL("./activity-glyphs.json", import.meta.url), "utf8"));
 const BG = "#0a0e14";
-const LEVELS = { NONE: "#161c26", FIRST_QUARTILE: "#2c4f80", SECOND_QUARTILE: "#3d6ca8", THIRD_QUARTILE: "#4f88d3", FOURTH_QUARTILE: "#60a3fd" };
+const LEVELS = { NONE: "#161c26", FIRST_QUARTILE: "#564b81", SECOND_QUARTILE: "#7467a9", THIRD_QUARTILE: "#9582d5", FOURTH_QUARTILE: "#b49cff" };
 
 const response = await fetch("https://api.github.com/graphql", {
   method: "POST",
